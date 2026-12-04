@@ -1,0 +1,13 @@
+{
+  "packageName": "sk.rewik.epilepsia",
+  "versionCode": 17,
+  "version": "1.16",
+  "apk": "EpiLINK-1.16.apk",
+  "sha256": "fa746a38c4e699f18ba90b802617919da49ce700baa77a972a46207dc1daa122",
+  "changes": [
+    "Nový prehľadnejší vzhľad a tmavý režim vo fialovej",
+    "Spodné menu Dnes, Denník, Lieky a Viac s tlačidlom Začal záchvat",
+    "Dnes s časovou osou dávok a prvá pomoc pri záchvate krok po kroku",
+    "Kalendár, lieky a karta epileptika v novom usporiadaní"
+  ]
+}
