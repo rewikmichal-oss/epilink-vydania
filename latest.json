@@ -1,13 +1,14 @@
 {
   "packageName": "sk.rewik.epilepsia",
-  "versionCode": 17,
-  "version": "1.16",
-  "apk": "EpiLINK-1.16.apk",
-  "sha256": "fa746a38c4e699f18ba90b802617919da49ce700baa77a972a46207dc1daa122",
+  "versionCode": 19,
+  "version": "1.18",
+  "apk": "EpiLINK-1.18.apk",
+  "sha256": "1a1e85aefc64d9ec69dcfa58855d571c98a059e16e4bfd330f5c57eb46335e62",
   "changes": [
-    "Nový prehľadnejší vzhľad a tmavý režim vo fialovej",
-    "Spodné menu Dnes, Denník, Lieky a Viac s tlačidlom Začal záchvat",
-    "Dnes s časovou osou dávok a prvá pomoc pri záchvate krok po kroku",
-    "Kalendár, lieky a karta epileptika v novom usporiadaní"
+    "Ukončiť a zapísať hneď pod časovačom záchvatu",
+    "Zapísať záchvat bez merania priamo v časti Pri záchvate",
+    "Nastavenie: užitie lieku sa dá zapisovať bez potvrdzovacieho okna",
+    "Prehľadnejšie okná, nastavenia a formuláre",
+    "Ďakujeme beta testerom: EpiLINK Plus máte doživotne zadarmo"
   ]
 }
